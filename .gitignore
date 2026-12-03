@@ -1,0 +1,241 @@
+
+# ==================================================
+# GAME DEVELOPMENT REPOSITORY
+# Unity + HDRP + Unreal Engine
+# Multiple projects in one repository
+# ==================================================
+
+
+# ==================================================
+# UNITY - ALL PROJECTS
+# ==================================================
+
+# Generated folders
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emory[Cc]aptures/
+**/[Rr]ecordings/
+**/.utmp/
+
+# Unity generated files
+*.log
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Unity crash and recovery files
+mono_crash.*
+.dirstamp
+tmpinst-dir.stamp
+
+# Unity build backups
+**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+**/*_BurstDebugInformation_DoNotShip/
+*.apk
+*.aab
+*.obb
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+# Unity IDE files
+**/.vs/
+**/.idea/
+**/.consulo/
+**/.gradle/
+**/ExportedObj/
+*.DotSettings.user
+.vsconfig
+
+# Unity HDRP / Shader generated caches
+**/[Aa]ssets/ShaderCache/
+**/[Aa]ssets/ShaderCache.meta
+**/[Aa]ssets/[Ss]ceneDependencyCache*
+**/[Aa]ssets/_Recovery/
+**/[Aa]ssets/_Recovery.meta
+
+# Addressables
+**/Addressables_Temp/
+**/Addressables_Temp.meta
+**/AddressableAssetsData/*/addressables_content_state.bin
+**/AddressableAssetsData/*/addressables_content_state.bin.meta
+**/AddressableAssetsData/link.xml
+**/AddressableAssetsData/link.xml.meta
+**/StreamingAssets/aa/
+**/StreamingAssets/aa.meta
+**/ServerData/
+
+# EDM4U
+**/GeneratedLocalRepo/
+**/GeneratedLocalRepo.meta
+
+# Android Gradle generated files
+**/Plugins/Android/**/*.gradle.backup*
+**/Plugins/Android/**/local.properties
+
+# Test Framework generated files
+**/Resources/PerformanceTestRunInfo.json
+**/Resources/PerformanceTestRunInfo.json.meta
+**/Resources/PerformanceTestRunSettings.json
+**/Resources/PerformanceTestRunSettings.json.meta
+**/InitTestScene*.unity
+**/InitTestScene*.unity.meta
+
+# Visual Scripting generated files
+**/Unity.VisualScripting.Generated/
+
+# UI Toolkit generated files
+**/UIElementsSchema/
+
+# Blender backups
+*.blend1
+*.blend1.meta
+
+# TouchDesigner caches
+**/TDImportCache/
+**/TDImportCache.meta
+
+# Crashlytics
+crashlytics-build.properties
+
+
+# ==================================================
+# UNREAL ENGINE - ALL PROJECTS
+# ==================================================
+
+# Generated folders
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+# Unreal autosaves and backups
+**/Autosaves/
+**/Backup/
+
+# Unreal build files
+**/Build/
+
+# Unreal IDE files
+**/.vs/
+**/.idea/
+**/.vscode/
+**/*.sln
+**/*.suo
+**/*.opensdf
+**/*.sdf
+**/*.VC.db
+**/*.VC.VC.opendb
+
+# Unreal compiler output
+**/*.obj
+**/*.pdb
+**/*.ilk
+**/*.pch
+**/*.ipch
+**/*.exp
+**/*.lib
+**/*.idb
+**/*.tlog/
+**/*.lastbuildstate
+
+# Unreal generated temporary files
+**/*.generated.h.tmp
+**/*.tmp
+
+# Unreal Insights
+**/*.utrace
+**/*.ucache
+
+# Unreal local editor settings
+**/Config/DefaultEditorPerProjectUserSettings.ini
+
+# Unreal local user files
+**/*.sln.DotSettings.user
+
+
+# ==================================================
+# VISUAL STUDIO / RIDER
+# ==================================================
+
+.vs/
+**/.vs/
+.idea/
+**/.idea/
+**/.vscode/
+**/.vscode/
+.gradle/
+**/.gradle/
+
+# IDE user settings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+
+# ==================================================
+# OPERATING SYSTEM FILES
+# ==================================================
+
+.DS_Store
+**/.DS_Store
+Thumbs.db
+**/Thumbs.db
+desktop.ini
+**/desktop.ini
+$RECYCLE.BIN/
+**/$RECYCLE.BIN/
+
+
+# ==================================================
+# LOGS AND TEMPORARY FILES
+# ==================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Unity generated folders - all projects
+**/Library/
+**/Temp/
+**/Obj/
+**/Logs/
+**/UserSettings/
+
+# ==================================================
+# OPTIONAL: LARGE GENERATED ARCHIVES
+# ==================================================
+
+# Uncomment if you don't want to commit these:
+# *.zip
+# *.7z
+# *.rar
+# *.tar
+# *.gz
