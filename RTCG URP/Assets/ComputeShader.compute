@@ -1,0 +1,29 @@
+#pragma kernel Spheres
+
+RWStructuredBuffer<float3> Result;
+
+float Time;
+float Radius;
+
+[numthreads(8, 1, 1)]
+void Spheres(uint3 id : SV_DispatchThreadID)
+{
+    //index of the sphere
+    uint index = id.x;
+
+    if (index >= Result.Length)
+        return;
+
+    //calculate position inside the radius
+    float angle = index * 2.39996 + Time;
+    float height = sin(Time + index) * Radius * 0.5;
+
+    float distance = sqrt(
+        max(0, Radius * Radius - height * height)
+    );
+
+    float x = cos(angle) * distance;
+    float z = sin(angle) * distance;
+
+    Result[index] = float3(x, height, z);
+}
